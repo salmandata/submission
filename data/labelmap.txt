@@ -1,0 +1,6 @@
+# label:color_rgb:parts:actions
+background:0,0,0::
+vegetation:34,139,34::
+urban:128,128,128::
+road:255,255,0::
+water:70,130,180::
