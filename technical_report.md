@@ -97,20 +97,7 @@ Implications:
 - Stratified is a good default choice
 - Consider your dataset when picking a strategy
 
-Discussion
 
-Limitations
-
-1. Very sparse labels (<0.1%) may not provide enough signal
-2. Some classes might be underrepresented in point samples
-3. Point labels don't capture spatial relationships explicitly
-
-Future Work
-
-1. Semi-supervised learning to use unlabeled pixels better
-2. Active learning to pick which points to label
-3. Consistency regularization
-4. Pseudo-labeling for unlabeled pixels
 
 Conclusion
 
@@ -131,8 +118,3 @@ Training takes significant time, especially for running all experiments. Based o
 
 The solution provides a practical approach when complete annotations aren't available. All the code is in place and ready to run - the experiments will produce results once training completes.
 
-References
-
-1. Chen, L. C., et al. "DeepLab: Semantic Image Segmentation with Deep Convolutional Nets, Atrous Convolution, and Fully Connected CRFs." TPAMI 2018.
-2. Long, J., et al. "Fully Convolutional Networks for Semantic Segmentation." CVPR 2015.
-3. Ronneberger, O., et al. "U-Net: Convolutional Networks for Biomedical Image Segmentation." MICCAI 2015.
